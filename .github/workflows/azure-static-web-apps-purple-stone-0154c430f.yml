@@ -23,6 +23,7 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: stable
+          flutter-version: 2.10.5
       - name: Build Flutter Web
         run: flutter build web
         working-directory: example
