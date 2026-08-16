@@ -23,6 +23,7 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: stable
+          # The example app still depends on pre-Dart-3 Flutter APIs.
           flutter-version: 2.10.5
       - name: Build Flutter Web
         run: flutter build web
